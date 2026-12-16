@@ -26,3 +26,5 @@ TODO for opensource
 
 * Start the command-line application:
 - `miniscot`
+
+2026 test edit
